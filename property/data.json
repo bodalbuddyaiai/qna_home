@@ -1,0 +1,116 @@
+{
+  "version": "v0",
+  "asOfDate": "2026-05",
+  "building": {
+    "name": "화병빌딩",
+    "address": {
+      "jibun": "서울시 중랑구 면목동 146-8",
+      "doroMyeong": "서울시 중랑구 동일로 638"
+    },
+    "transport": {
+      "subway": [
+        { "line": "서울지하철 7호선", "station": "면목역", "walkMinutes": 10 }
+      ],
+      "bus": "건물 정면 동일로 버스정류장 인접",
+      "road": "동일로 왕복 6차선, 면목2동 사거리 코너"
+    },
+    "neighborhood": "병원·의원 다수, 메인 도로변 가시성 양호",
+    "structure": {
+      "groundFloors": 5,
+      "basementFloors": 1,
+      "elevator": false,
+      "parkingSpaces": 6,
+      "primaryUse": "근린생활시설 및 업무시설",
+      "zoning": "제1종근린생활시설/1세대",
+      "useApprovalDate": "1989-09-01",
+      "violationStatus": false
+    },
+    "areasSqm": {
+      "land": 352.8,
+      "buildingFootprint": 173.88,
+      "grossFloorArea": 956.88
+    },
+    "areasPyeong": {
+      "land": 106.72,
+      "buildingFootprint": 52.62,
+      "grossFloorArea": 289.45
+    }
+  },
+  "tenancy": {
+    "vacancy": false,
+    "monthlyAdminFeeKrw": 60000,
+    "leases": [
+      {
+        "floor": "1F",
+        "tenant": "건물주(자가 사용)",
+        "type": "owner-occupied",
+        "depositKrwMan": 0,
+        "monthlyRentKrwMan": 0,
+        "marketRentKrwMan": 400,
+        "expiry": null
+      },
+      {
+        "floor": "2F",
+        "tenant": "자수공장",
+        "type": "wolse",
+        "depositKrwMan": 4000,
+        "monthlyRentKrwMan": 200,
+        "expiry": "2026-09-30"
+      },
+      {
+        "floor": "3F-5F",
+        "tenant": "교회",
+        "type": "jeonse",
+        "depositKrwMan": 29000,
+        "monthlyRentKrwMan": 0,
+        "convertibleMonthlyRentKrwMan": 330,
+        "expiry": "2026-06-30"
+      },
+      {
+        "floor": "B1",
+        "tenant": "실(섬유)공장",
+        "type": "wolse",
+        "depositKrwMan": 5000,
+        "monthlyRentKrwMan": 190,
+        "expiry": "2026-06-05"
+      }
+    ]
+  },
+  "income": {
+    "currency": "KRW",
+    "unit": "만원",
+    "current": {
+      "monthlyRentTotal": 790,
+      "annualRent": 9480,
+      "annualOpex": 250,
+      "noi": 9230
+    },
+    "scenarioJeonseToWolse": {
+      "monthlyRentTotal": 1120,
+      "annualRent": 13440,
+      "annualOpex": 250,
+      "noi": 13190
+    }
+  },
+  "encumbrances": {
+    "mortgage": {
+      "lender": "하나은행",
+      "principalKrwMan": 82000,
+      "lienOrder": 1
+    },
+    "totalDepositLiabilityKrwMan": 38000,
+    "otherRights": "없음",
+    "registryNotes": "없음"
+  },
+  "saleTerms": {
+    "askingPriceKrwMan": 430000,
+    "minimumPriceKrwMan": 410000,
+    "kbAppraisalPriceKrwMan": 475000,
+    "kbAppraisalYear": 2026,
+    "timing": "즉시 가능",
+    "privateSaleAcceptable": "무관",
+    "useBrokerAcceptable": "무관",
+    "preferredBuyerType": "특별 조건 없음",
+    "avoidBuyerType": "사기 위험 비정상 거래"
+  }
+}
